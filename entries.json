@@ -210,5 +210,33 @@
       "After a short break because of holiday, I got back to work and started discussing the proposal for a new project, to be honest most of the ideas were not good so we took more than a meeting to get to a final idea, when I thought we were getting hands on the project, someone found a bug in my project.",
       "Actually I don't feel bad about it, I was expecting that to happen, and it's just something that was out of the scope, I'm happily working on it but it became harder than I expected, also I'm reviewing the next project and preparing for it, I hope to start it next week."
     ]
+  },
+  {
+    "number": 16,
+    "title": "Fixes",
+    "summary": "Fixing bugs and preparing for the next project.",
+    "href": "entry-16-fixes.html",
+    "pageTitle": "Entry 16 — Fixes | Camou's Blog",
+    "heading": "Blog Entry 16: Week 16",
+    "content": [
+      "This week I thought I would just sending the fix and getting hands on the next project, but the fix I did added more complexity to the application, it's just something ambiguous that was not handled correctly, but while my Pull Request was being reviewed, I had time to work in the other project.",
+      "Since monday the proposal was approved and I wanted to work on it, but the fix that I was working took most of my time so I couldn't do much, I only was able to do some minnor changes that are just part of the starter code, I hope to get more time next week to work on it and help my buddy with it."
+    ]
+  },
+  {
+    "number": 17,
+    "title": "Final week",
+    "summary": "Wrapping up the semester (not the internship)",
+    "href": "entry-17-final-week.html",
+    "pageTitle": "Entry 17 — Final week | Camou's Blog",
+    "heading": "Blog Entry 17: Week 17",
+    "content": [
+      "This is a sad week, it is my last one in Guadalajara, I think I didn't mention before I had to realocate for this internship and now I have to go back to my home city, to be honest I don't regret about anything, I had a great time and learned a lot, I met great people and made friends that I expect to keep in my life, I will miss everything and I expect to be able to come back in the future as a full time.",
+      "To be honest I don't think I should talk about anything technical, I just finished my last task and it was approved, I'm hands on in the new project but nothing new, I'd rather wrap up this experience.",
+      "As I mentioned, I'm sad to leave, but I'm completelty grateful for this opportunity, I don't have enough words to express my gratitude to all the people that made this possible, and I will keep working remotely with my team to become a full time member of it!",
+      "I will miss Guadalajara, the people, the food, the weather, and everything that made this experience unique and unforgettable. I might keep writing about my experience in the future, but for now, this is the end of my internship on this city, and I will always remember it with joy.",
+      "I'd really love to mention everyone that was part of this experience, but I don't want to expose anything sensitive, so thanks to EFTLink, MDC, and Cohort 3 for making this experience unique and unforgettable.",
+      "<img src=\"images/presentation.png\" alt=\"Intern showcase presentation\" />"
+    ]
   }
 ]
